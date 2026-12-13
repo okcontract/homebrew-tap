@@ -2,10 +2,9 @@ class Chainwall < Formula
   desc "Registry CLI, Lambdascript compiler and language server for Chainwall"
   homepage "https://chainwall.org"
   url "https://github.com/okcontract/chainwall-cli-arbitrum.git",
-      revision: "c400a311e1d395204498306911a24c5b5e8eb8b5"
-  version "0.3.2"
+      revision: "ec58096925055d8d6fa637be87cce19a3c200551"
+  version "0.4.0"
   license "BUSL-1.1"
-  revision 1
   head "https://github.com/okcontract/chainwall-cli-arbitrum.git", branch: "main"
 
   depends_on "zig" => :build
