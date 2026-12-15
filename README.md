@@ -18,6 +18,27 @@ Homebrew installs Foundry as a dependency, since `chainwall` calls `cast` for wa
 
 Supported on Apple Silicon Macs and Linux. The bundled factory addresses target Arbitrum One.
 
-## License
+## oksolc
+
+```sh
+brew install okcontract/tap/oksolc
+brew test okcontract/tap/oksolc
+```
+
+If Homebrew asks for trust, run `brew trust --formula okcontract/tap/oksolc`
+and repeat the install command.
+
+Homebrew builds [oksolc](https://github.com/okcontract/oksolc) from source
+with Zig and installs the CLI, the `libsolc` shared library and its C header.
+The CLI includes the [okevm](https://github.com/okcontract/okevm) engine.
+Run `oksolc test` in a Solidity project without installing Forge.
+
+Compilation and native tests use up to two jobs by default. Use
+`oksolc test --adaptive` to adjust concurrency to the host, or
+`oksolc test --no-cache` to skip the persistent compiler cache.
+
+## Licenses
 
 The chainwall CLI is licensed under BUSL-1.1. See the [CLI repository](https://github.com/okcontract/chainwall-cli-arbitrum) for terms.
+
+The oksolc compiler and CLI are distributed under [GPL-3.0](https://github.com/okcontract/oksolc/blob/main/LICENSE.txt).
